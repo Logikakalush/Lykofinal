@@ -1,0 +1,98 @@
+body {
+    font-family: sans-serif;
+    background-color: #407F7F;
+    font-size: 22px;
+}
+
+div{
+    display: flex;
+    padding: 10px;
+}
+div p{
+    width: 500px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+img {
+    border-radius: 50px;
+}
+
+header{
+    background-color: #152C55;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.catalog{
+    display: flex;
+    flex-wrap:wrap ;
+}
+article{
+    width:350px;
+    height: 320px;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 10px;
+}
+td{
+  border: 5px solid blue;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: #152C55;
+  color: white;
+}
+nav{
+ display: flex;
+ justify-content: space-around;
+}
+
+nav a{
+ text-decoration: none;
+ border: 10px solid #407F7F;
+ border-radius: 10px;
+ padding: 10px;
+ color: #407F7F;
+ opacity: 0.5;
+}
+
+
+a:hover{
+opacity: 1;
+transition: 2s;
+}
+h1{
+    color: white;
+    font-family: Verdana ;
+}
+h2{
+    background-color: #152C55;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+}
+footer p{
+    background-color: #152C55;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+}
+.reviews img{
+    float: left;
+}
+.reviews p{
+    margin-left: 140px;
+}
+.reviews article:last-child{
+    position: relative;
+    bottom: 150px;
+}
+.reviews{
+    height: 300px;
+}
+.catalog article{
+    margin: 10px;
+}
